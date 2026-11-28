@@ -1,8 +1,27 @@
-# React + Vite
+# React Shopping Cart
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A React storefront: browse products, open a product page and manage a cart, with shared state handled through React Context.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react/README.md) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+- Product list loaded from the [DummyJSON](https://dummyjson.com/products) API
+- Product details page
+- Cart: add, remove and update items
+- Global cart state with React Context
+- Error boundary and a not-found page
+- Responsive layout with React Bootstrap
+
+## Stack
+
+React · React Router · Context API · React Bootstrap · Vite
+
+## Run it locally
+
+```bash
+npm install
+npm run dev
+```
+
+---
+
+Built by [Iruesiri Igho-Iggue](https://github.com/ighoiggueiruesiri) · [Portfolio](https://www.resourcexity.com/portfolio)
